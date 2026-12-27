@@ -1,0 +1,9 @@
+{
+  "name": "NoFallDamageUntilShipLands",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Dustin21335/NoFallDamageUntilShipLands",
+  "description": "A Lethal Company mod stops fall damage until the ship lands!",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
